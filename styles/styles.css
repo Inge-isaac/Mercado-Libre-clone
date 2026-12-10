@@ -20,27 +20,27 @@ body{
     column-gap: 2rem;
     row-gap: 1.2rem;
     padding: .8rem 1rem 1.2rem 1rem;
-    justify-content: space-between;
+    justify-content: space-around;
     width: 100%;
     background-color: #ffe600;
+   
    
 }
 .nav-header-logo-nav-left{
     display: flex;
     width: 100%;
     grid-area: nav-left-top;
-    flex-direction: row;
     justify-content: flex-start;
 }
 .nav-header-logo-nav-left img{
-    width: 100%;
-    height: 100%;
+    display: flex;
+    width: 35%;
+   
     object-fit: contain;
     background-repeat: no-repeat;
-}
+    }
 .nav-center-top{
     display: flex;
-    flex-direction: row;
     grid-area: nav-center-top; 
     width: 100%; 
     box-sizing: border-box;
@@ -59,8 +59,21 @@ body{
     font-size: 1.6rem;
     font-family: inherit;
     background-color: #fff;
-    box-sizing: border-box;
+    box-sizing: border-box;   
     
+}
+.nav-center-top button{
+    display: flex;
+    width: 10%;
+   justify-content: center;
+   border: none;
+   cursor: pointer;
+}
+.lupa{
+    display: flex;
+    width: 10%;
+    align-self: center;
+    margin-right: 1.7rem;
 }
 .nav-right-top{
     display: flex;
@@ -68,10 +81,12 @@ body{
      grid-area: nav-right-top;
      align-items: center;
      height: 4rem;
-     justify-content: flex-end;
+     justify-content: flex-start;
+     
 }
 .nav-right-top img{
     display: flex;
+    
     max-width: 34rem;
     max-height: 3.9rem;
     overflow-clip-margin: content-box;
@@ -118,4 +133,180 @@ body{
     font-size: 1.4rem;
     text-overflow: ellipsis;
     white-space: nowrap;
+}
+.nav-center-bottom{
+    display: flex;
+    flex-direction: row;
+    grid-area: nav-center-bottom;
+    padding: .4rem;
+    height: 3.6rem;
+    /* overflow: hidden; */
+}
+.nav-center-bottom a{
+    display: flex;
+    position:relative;
+    text-decoration: none;
+    padding: 0;
+    line-height: 1.8rem;
+    border: none;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.nav-menu-list{
+    display: flex;
+    align-items: flex-end;
+    list-style: none;
+    flex-wrap: nowrap;
+    height: 2.8rem;
+    margin-right: 1.5rem;
+    list-style: none;
+}
+.nav-menu-list li{
+    display: flex;
+    align-items:flex-end;
+    height: 2.8rem;
+    margin-right: 1.5rem;
+}
+
+.nav-menu-item{
+    display: flex;
+    align-items: flex-end;
+    height: 2.8rem;
+    margin-right: 1.5rem;
+    font-size: 1.4rem;
+    list-style: none;
+    cursor: pointer;
+   
+}
+.nav-menu-item a{
+    text-decoration: none;
+    font-weight: 400;
+    position: relative;
+}
+
+
+.nav-right-bottom{
+    display: flex;
+    flex-flow: row nowrap;
+    grid-area: nav-right-area;
+    justify-content: flex-end;
+}
+
+
+
+.nav-header-menu-right{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    height: 2.8rem;
+    grid-area: nav-right-bottom;
+    
+}
+.nav-right-bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: flex-end;
+    position: relative;
+    height: 2rem;
+    min-height: initial;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    
+
+}
+.user-menu{
+    margin-left: 2.2rem;
+    list-style: none;
+}
+.nav-header-menu-list-right{
+    display: flex;
+}
+.nav-header-menu-list-right a{
+    display: flex;
+    position:relative;
+    text-decoration: none;
+    padding: 0;
+    line-height: 1.8rem;
+    border: none;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.root-app{
+    background-color:lightgrey;
+    height: 70vh;
+}
+
+.carousel{
+    display: flex;
+    transition: transform;
+    transform: translate3d(0px, 0px, 0px);
+    will-change: transform;
+    flex-direction: row;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    justify-content: space-around;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 1rem;
+    width: 23rem;
+    height: 80%;
+    cursor: pointer;
+    justify-content: center;
+    align-items: center;
+    row-gap: 1rem;
+    margin-top: 1rem;
+    /* margin-left: 1rem; */
+    position: relative;
+   
+}
+
+.card h3{
+    display: flex;
+    font-size: 1.4rem;
+    margin-top: -9rem;
+    flex-wrap: wrap;
+}
+.card img{
+    width: 100%;
+    height: 20%;
+    object-fit: contain;
+    margin: 0;
+    padding: 0;
+}
+.card p{
+    display: flex;
+    line-height: 1.8rem;
+    font-weight: 400;
+    font-size: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+.card button{
+    display: flex;
+    flex-wrap: nowrap;
+    width: 60%;
+    height: 3rem;
+    position: absolute;
+    bottom: 2rem;
+    border:none;
+    cursor: pointer;
+    background: rgba(65, 137, 230, .15);
+    border-radius: .4rem;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.6rem;
+    padding: 0;
+    margin: 0;
+    /* margin: 1.6rem; */
 }
