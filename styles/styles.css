@@ -331,9 +331,26 @@ body{
         width: 100%;
     }
 }
-summary .nsv-more-info li a{
-    text-decoration: none;
+.nav-footer-primaryinfo{
+    vertical-align: top;
+    position: relative;
+    display: flex;
+    flex-direction: column-reverse;
+    margin: 0;
+    border: 0;
+    padding-top: 0;
+    font-size: 0;
 }
+.list-items-glossary{
+    display: flex;
+    justify-content: left;
+    flex-wrap: wrap;
+    color: #999;
+    padding: 0;
+    margin: 0;
+    list-style-type:none ;
+}
+
 .more-info{
     width: 30rem;
     border: 1px solid #ddd;
@@ -367,7 +384,7 @@ summary .nsv-more-info li a{
     width: auto;
     margin: 1.6rem;
     font-size: 1.4rem;
-    text-decoration: none;
+   
 }
 .contenido a{
     text-decoration: none;
