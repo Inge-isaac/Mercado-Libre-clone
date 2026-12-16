@@ -26,15 +26,6 @@ body{
     background-color: #ffe600;
 }
 
-/* .gradient{
-    bottom: 0px;
-    height: 30%;
-    left: 0px;
-    position: absolute;
-    width: 100%;
-    z-index: 3;
-    background: linear-gradient(transparent, rgba(235, 235, 235));
-} */
 .nav-header-logo-nav-left{
     display: flex;
     width: 100%;
@@ -255,7 +246,7 @@ body{
 
 .root-app{
     background-color:lightgrey;
-    height: 100vh;
+    min-height: 100vh;
     /* flex: 1; */
     width: 100%;
     padding: 0;
@@ -420,6 +411,100 @@ body{
 .double-cta-container{
     display:flex;
     align-items: center;
+}
+
+/* recomendacion carousel */
+.recomendacion-carousel{
+    display: flex;
+    width: 100%;
+    background-color: #fff;
+    height:100%;
+    justify-content: flex-start;
+    flex-direction: column;
+    margin-top: 3rem;
+}
+.recomendacion-carousel-section{
+    display: flex;
+  
+    height: 12rem;
+}
+.recomedacion-img{
+    display: flex;
+    object-fit: fill;
+}
+
+.padre{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin: 1rem;
+}
+.title{
+    display: flex;
+    padding-bottom: 1rem;
+    width: 100%;
+}
+.hijo{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    background-color: #fff;
+    width: 35rem;
+    height: 33rem;
+    gap: 1rem;
+    border-radius: .5rem;
+    align-items: flex-start;
+    padding: 1rem;
+}
+.img{
+    display: flex;
+    background-image: url(/assets/img/envio.png);
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+    background-repeat: no-repeat;
+    align-self: center;
+}
+.descripcion{
+    display: flex;
+    align-self: center;
+}
+.descuento{
+    display: flex;
+    margin: .5rem;
+}
+.sp1{
+    display: flex;
+    margin-right: .5rem;
+    color: #fff;
+    background-color:#00A650;
+    border: 1px;
+    font-weight: 400;
+}
+.sp2{
+    text-decoration: line-through;
+    color: #757575;
+}
+.precio-cel{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+.p-real{
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+    align-items: flex-end;
+}
+.precio{
+    font-size: 1.9rem;
+    font-weight: 500 ;
+}
+.meses-a-interes{
+   margin-top: -1rem;
+}
+.envio{
+    color:#00A650
 }
 
 
