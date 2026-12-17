@@ -533,6 +533,133 @@ body{
 .title-off span{
     color: #3483fa;
 }
+
+/* card #2 */
+.title-off-2 .deals{
+     font-weight: 900;
+}
+.product-2-m{
+    display: flex;
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    width: 100%;
+    height: 100%;
+    background-color: #f3f8fa;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+.img-product-2{
+     width: 100%;
+    height: 15rem;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    margin: 1rem;
+    transform: scale(1.5);
+}
+.features-2{
+    display: flex;
+    flex-direction: column;
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+    margin-left: 1rem;  
+}
+.description-2{
+   text-decoration: none;
+    color: #757575;
+    margin-top: 0;
+}
+.descuento-2{
+    display: flex;
+}
+.descuento-m-2{
+    background-color:#00A650;
+}
+/* card #3 */
+.title-off-3 .deals{
+     font-weight: 900;
+}
+.product-3-m{
+    display: flex;
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    width: 100%;
+    height: 100%;
+    background-color: #f3f8fa;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+}
+.img-product-3{
+     width: 100%;
+    height: 15rem;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    margin: 1rem;
+    transform: scale(1.5);
+}
+.features-3{
+    display: flex;
+    flex-direction: column;
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+    margin-left: 1rem;  
+}
+.description-3{
+   text-decoration: none;
+    color: #757575;
+    margin-top: 0;
+}
+.descuento-3{
+    display: flex;
+}
+.descuento-m-3{
+    background-color:#00A650;
+}
+/* card #4 */
+.title-off-3 .deals{
+     font-weight: 900;
+}
+.product-4-m{
+    display: flex;
+    grid-column: 4 / 5;
+    grid-row: 2 / 3;
+    width: 100%;
+    height: 100%;
+    background-color: #f3f8fa;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.img-product-4{
+     width: 100%;
+    height: 15rem;
+    object-fit: contain;
+    background-repeat: no-repeat;
+    margin: 1rem;
+    transform: scale(1.5);
+}
+.features-4{
+    display: flex;
+    flex-direction: column;
+    grid-column: 4 / 5;
+    grid-row: 3 / 4;
+    margin-left: 1rem;  
+}
+.description-4{
+   text-decoration: none;
+    color: #757575;
+    margin-top: 0;
+}
+.descuento-4{
+    display: flex;
+}
+.descuento-m-4{
+    background-color:#00A650;
+}
+
 .deals{
     font-weight: 900;
 }
@@ -556,10 +683,11 @@ body{
     justify-content: center;
 }
 .features{
+    display: flex;
+    flex-direction: column;
     grid-column: 1 / 2;
     grid-row: 3 / 4;
-    margin-left: 1rem;
-   
+    margin-left: 1rem;  
 }
 .description{
     text-decoration: none;
