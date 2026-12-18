@@ -11,6 +11,7 @@ body{
     font-family: "Proxima Nova", -apple-system, Roboto, Arial, sans-serif, sans-serif;
     border-collapse: collapse;
     font-size: 1.3rem;
+    background-color:#ebebeb;
 }
 .header{
     display:grid;
@@ -244,8 +245,134 @@ body{
     font-weight: 400;
 }
 
+
+/* seccion loyalty */
+
+@media (max-width: 1179.98px) {
+    .loyalty {
+        margin: 42px 24px;
+    }
+}
+.loyalty{
+    margin: 4.2rem auto;
+    max-width: 1180rem;
+    position: relative;
+}
+.wrapper-loyalty{
+    width: 90%;
+    background-color: #fff;
+    margin: 0 auto;
+    margin-bottom: 6rem;
+}
+.loyalty-header{
+    display: flex;
+    align-items: center;
+    border-top-left-radius: .6rem;
+    border-top-right-radius: .6rem;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.6rem 2rem;
+    background-color: #E60063;
+    width: 100%;
+    margin: 0 auto;
+    
+    
+}
+.loyalty-widge{
+    width: 10rem;
+    object-fit: cover;
+    color: #fff;
+}
+.loyalty-widget-title-container{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 4rem;
+    justify-content: center;
+    margin-left: -19rem;
+}
+.loyalty-widget-title{
+    color: #fff;
+    margin-left: 4rem;
+}
+.loyalty-header-left{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 1.2rem;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.loyalty-header-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    font-size: 1.4rem;
+    height: 3.2rem;
+    line-height: 3.2rem;
+    padding: 0 1.2rem;
+    justify-content:flex-end;
+    background-color: #fff;
+    color: #3483fa;
+    cursor: pointer;
+}
+
+.loyalty-body{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
+    background-color: #fff;
+    
+}
+
+.loyalty-widget-v2__benefit--separator:first-child{
+    padding-left: 0;
+}
+.loyalty-widget-v2__benefit--separator{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: .8rem;
+    padding: 0 2.8rem;
+    position: relative;
+    width: 100%;
+    margin-bottom: 3rem;
+}
+.loyalty-widget-benefit{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .8rem;
+    justify-content: center;
+    padding: 0 2.8rem;
+    position: relative;
+    width: 100%;
+    
+}
+.loyalty-widget-v2__benefit-image {
+    height: auto;
+    max-width: 28rem;
+}
+.loyalty-widget-v2__benefit-image--old{
+    width: 100%;
+}
+.loyalty-widge-benefit-text{
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.8rem;
+    position: relative;
+    text-align: center;
+}
+
+/* Fin seccion loyaty */
+
 .root-app{
-    background-color:lightgrey;
     min-height: 100vh;
     /* flex: 1; */
     width: 100%;
@@ -287,11 +414,12 @@ body{
 }
 .card img{
     width: 100%;
-    height: 20%;
+    height: 35%;
     object-fit: contain;
     margin: 0;
     padding: 0;
 }
+
 .card p{
     display: flex;
     line-height: 1.8rem;
