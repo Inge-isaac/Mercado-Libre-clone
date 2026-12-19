@@ -263,6 +263,8 @@ body{
     background-color: #fff;
     margin: 0 auto;
     margin-bottom: 6rem;
+    border-bottom-left-radius: 6px;
+    border-bottom-right-radius: 6px;
 }
 .loyalty-header{
     display: flex;
