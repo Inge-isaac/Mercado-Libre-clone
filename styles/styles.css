@@ -390,8 +390,17 @@ body{
     position: relative;
     text-align: center;
 }
-
 /* Fin seccion loyaty */
+
+
+/* seccion carousel recomendacion */
+
+
+
+
+/* fins seccion carousel recomendacion */
+
+
 
 .root-app{
     min-height: 100vh;
@@ -599,11 +608,15 @@ body{
     flex-wrap: nowrap;
     background-color: #fff;
     width: 35rem;
-    gap: 1rem;
+    gap: 2rem;
     border-radius: .5rem;
     align-items: flex-start;
     padding: 1rem;
-   margin-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+.title-deals{
+    font-weight: 600;
+    font-size: 1.8rem;
 }
 .img{
     display: flex;
@@ -611,8 +624,13 @@ body{
     height: 10rem;
     object-fit: contain;
     background-repeat: no-repeat;
-    align-self: center;
+    justify-content: center;
 }
+.img img{
+    display: flex;
+    transform: scale(1.5);
+}
+    
 .descripcion{
     display: flex;
     align-self: center;
